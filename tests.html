@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Самопроверки — Recursion Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Самопроверки</h1>
+    <p>Проверка рекурсивных функций проекта.</p>
+    <ul id="test-results"></ul>
+    <p id="summary" role="status"></p>
+    <p><a href="index.html">Вернуться в Recursion Lab</a></p>
+  </main>
+
+  <script src="logic.js"></script>
+  <script>
+    const results = runSelfTests();
+    const list = document.querySelector("#test-results");
+    let passed = 0;
+
+    results.forEach((success, index) => {
+      const item = document.createElement("li");
+      item.textContent = `Тест ${index + 1}: ${success ? "пройден" : "ошибка"}`;
+      item.style.color = success ? "#39ff88" : "#ff6b6b";
+      list.append(item);
+      if (success) passed += 1;
+    });
+
+    document.querySelector("#summary").textContent =
+      `Пройдено ${passed} из ${results.length} тестов.`;
+  </script>
+</body>
+</html>
