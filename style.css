@@ -1,0 +1,102 @@
+:root {
+  color-scheme: dark;
+  --bg: #050807;
+  --panel: #0c1511;
+  --green: #39ff88;
+  --muted: #a6b8ad;
+  --border: #24583b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(ellipse at top, #102419, var(--bg) 65%);
+  color: #e7f5eb;
+  font-family: Consolas, "Courier New", monospace;
+}
+
+main {
+  width: min(100% - 32px, 1000px);
+  margin: 48px auto;
+}
+
+h1, h2 {
+  color: var(--green);
+  text-shadow: 0 0 12px #39ff8866;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+}
+
+p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.inputs, #results {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  color: var(--green);
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  color: #fff;
+  font: inherit;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 18px;
+  border: 1px solid var(--green);
+  border-radius: 8px;
+  background: #12351f;
+  color: var(--green);
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1b4d2c;
+}
+
+.card {
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel);
+  overflow-wrap: anywhere;
+}
+
+footer {
+  padding: 24px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (max-width: 650px) {
+  main {
+    margin: 24px auto;
+  }
+
+  .inputs, #results {
+    grid-template-columns: 1fr;
+  }
+}
