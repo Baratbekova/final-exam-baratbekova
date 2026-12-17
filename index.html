@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recursion Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Recursion Lab</h1>
+    <p>Сравни рекурсивные функции на трёх входных значениях.</p>
+
+    <section class="inputs" aria-label="Три значения для сравнения">
+      <label>Значение 1 <input id="input1" type="text" value="48"></label>
+      <label>Значение 2 <input id="input2" type="text" value="18"></label>
+      <label>Значение 3 <input id="input3" type="text" value="30"></label>
+    </section>
+
+    <label>Функция
+      <select id="function">
+        <option value="gcd">НОД двух чисел</option>
+        <option value="reverse">Перевернуть строку</option>
+      </select>
+    </label>
+
+    <button id="run">Запустить сравнение</button>
+    <p id="status" role="status">Введите значения и нажмите кнопку.</p>
+    <section id="results" aria-live="polite"></section>
+    <section>
+      <h2>История запусков</h2>
+      <ul id="history"></ul>
+    </section>
+  </main>
+
+  <footer>Амина Баратбекова</footer>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
